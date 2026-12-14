@@ -1,0 +1,3 @@
+# Define project specific obfuscation rules here.
+-enable-prop-indirect
+-keep-global-name
